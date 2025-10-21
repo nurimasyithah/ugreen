@@ -1,0 +1,188 @@
+@baseURL = http://127.0.0.1:8000
+@prefix = /v1
+
+# ==============================================
+# 🔐 AUTH API TESTS
+# ==============================================
+
+### Register User
+POST {{baseURL}}{{prefix}}/register
+Content-Type: application/json
+Accept: application/json
+
+{
+    "nama": "Test User",
+    "email": "testuser@example.com",
+    "password": "password123",
+    "password_confirmation": "password123",
+    "no_hp": "081234567890"
+}
+
+### Login User
+POST {{baseURL}}{{prefix}}/login
+Content-Type: application/json
+Accept: application/json
+
+{
+    "email": "testuser@example.com",
+    "password": "password123"
+}
+
+### Test Login with Wrong Password
+POST {{baseURL}}{{prefix}}/login
+Content-Type: application/json
+Accept: application/json
+
+{
+    "email": "testuser@example.com",
+    "password": "wrongpassword"
+}
+
+### Test Register with Invalid Email
+POST {{baseURL}}{{prefix}}/register
+Content-Type: application/json
+Accept: application/json
+
+{
+    "nama": "Test User 2",
+    "email": "invalid-email",
+    "password": "password123",
+    "password_confirmation": "password123",
+    "no_hp": "081234567890"
+}
+
+### Test Register with Existing Email
+POST {{baseURL}}{{prefix}}/register
+Content-Type: application/json
+Accept: application/json
+
+{
+    "nama": "Test User 3",
+    "email": "testuser@example.com",
+    "password": "password123",
+    "password_confirmation": "password123",
+    "no_hp": "081234567891"
+}
+
+# ==============================================
+# 📝 BERITA API TESTS
+# ==============================================
+
+### Create Berita
+POST {{baseURL}}{{prefix}}/berita
+Content-Type: application/json
+Accept: application/json
+
+{
+    "author_id" : "1",
+    "image_url" : "https://example.com/image.jpg",
+    "translations": {
+        "id": {
+            "judul": "Judul Berita dalam Bahasa Indonesia",
+            "slug": "judul-berita-dalam-bahasa-indonesia",
+            "deskripsi": "Deskripsi berita dalam Bahasa Indonesia",
+            "manfaat": ["Manfaat 1", "Manfaat 2"]
+        },
+        "en": {
+            "judul": "News Title in English",
+            "slug": "news-title-in-english",
+            "deskripsi": "News description in English",
+            "manfaat": ["Benefit 1", "Benefit 2"]
+        }
+    }
+}
+
+### Get All Berita
+GET {{baseURL}}{{prefix}}/berita
+Accept: application/json
+
+### Get Berita by ID
+GET {{baseURL}}{{prefix}}/berita/1
+Accept: application/json
+
+# ==============================================
+# 🛍️ PRODUK API TESTS
+# ==============================================
+
+### Get All Produk
+GET {{baseURL}}{{prefix}}/produk
+Accept: application/json
+
+### Get Produk by ID
+GET {{baseURL}}{{prefix}}/produk/1
+Accept: application/json
+
+### Create Produk
+POST {{baseURL}}{{prefix}}/produk
+Content-Type: application/json
+Accept: application/json
+
+{
+    "kategori_id": 1,
+    "harga": 150000,
+    "stok": 100,
+    "image_url": "https://example.com/product.jpg",
+    "translations": {
+        "id": {
+            "nama": "Produk Nilam Indonesia",
+            "slug": "produk-nilam-indonesia",
+            "deskripsi": "Deskripsi produk nilam berkualitas tinggi",
+            "manfaat": ["Manfaat 1", "Manfaat 2"]
+        },
+        "en": {
+            "nama": "Indonesian Nilam Product",
+            "slug": "indonesian-nilam-product",
+            "deskripsi": "High quality nilam product description",
+            "manfaat": ["Benefit 1", "Benefit 2"]
+        }
+    }
+}
+
+# ==============================================
+# 📂 KATEGORI API TESTS
+# ==============================================
+
+### Get All Kategori
+GET {{baseURL}}{{prefix}}/kategori
+Accept: application/json
+
+### Get Kategori by ID
+GET {{baseURL}}{{prefix}}/kategori/1
+Accept: application/json
+
+# ==============================================
+# 👥 USER API TESTS
+# ==============================================
+
+### Get All Users
+GET {{baseURL}}{{prefix}}/users
+Accept: application/json
+
+### Get User by ID
+GET {{baseURL}}{{prefix}}/users/1
+Accept: application/json
+
+# ==============================================
+# 💰 TRANSAKSI API TESTS
+# ==============================================
+
+### Get All Transaksi
+GET {{baseURL}}{{prefix}}/transaksi
+Accept: application/json
+
+### Get Transaksi by ID
+GET {{baseURL}}{{prefix}}/transaksi/1
+Accept: application/json
+
+# ==============================================
+# 🔔 NOTIFIKASI API TESTS
+# ==============================================
+
+### Get All Notifikasi
+GET {{baseURL}}{{prefix}}/notifikasi
+Accept: application/json
+
+### Get Notifikasi by ID
+GET {{baseURL}}{{prefix}}/notifikasi/1
+Accept: application/json
+

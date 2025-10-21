@@ -1,0 +1,79 @@
+# Pakai ini
+
+Halaman beranda
+[x] Ambil data produk dari db
+
+Halaman Produk
+[x] filter produk
+[x] tampilan produk berubah setelah fitler
+[x] hapus "beli"
+
+Halaman Detail Produk
+[x] Ambil data dari db
+[x] Sesuaikan data yang ditampilkan
+[x] Fitur beli sekarang, mengarah ke what ADMIN
+[x] Jika tekan beli barang, buat data transaksi
+
+Halaman News
+[x] hapus pagination
+[x] ganti bahasa
+
+Halaman Detail News
+[x] Ambil data dari db
+[x] Hapus fitur switch News
+[x] Hapus fitur bagikan
+
+Halaman Profile
+[x] Buat halaman profile (seperti figma)
+[x] Fitur Ganti Password
+[x] ambil data dari BE
+[x] update profile
+
+=============== ADMIN
+Halaman Dashboard
+[] Grafik penjualan
+[x] Ganti Produk Populer ke News terbaru
+[x] Ganti Inventory ke User
+
+Halaman Produk
+[x] Tambahkan Alert untuk setiap aksi
+[] Search
+
+Halaman Detail Produk (DONE)
+[x]
+
+Halaman Create Produk
+[x] Kolom Manfaat dinamis, bisa tambah atau kurang
+[x] Kategori Dinamik dari db
+
+Halaman Edit Produk
+[x] Kolom Manfaat dinamis, bisa tambah atau kurang
+[x] Kategori Dinamik dari db
+
+Halaman Pesanan
+[x] Ganti nama jadi transaksi
+[x] Hapus status
+
+Halaman Berita
+[x] Hapus Status Berita
+[] Search
+
+Halaman Detail Berita
+[x] Buat Halaman Detail Berita
+
+Halaman Create Berita
+[x] Upload Image
+[x] Fungsi upload Berita
+
+Halaman Update Berita
+[x] Buat Halaman update Berita
+[x] Fungsi Update Berita
+[x] Fungsi update image Berita
+
+Halaman User
+[x] Buat Halaman list User
+
+Halaman Profile ADMIN && user
+[x] Ambil data db
+[x] fitur Reset Password
+[x] Edit Data
